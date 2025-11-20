@@ -211,8 +211,8 @@ def create_workspace_view(run_id: str, experiment_name: str, project: str = "spd
         ws.Tags("tags").isin([experiment_name]),
     ]
 
-    # Save as a new view
-    workspace.save_as_new_view()
+    # # Save as a new view
+    # workspace.save_as_new_view()
 
     return workspace.url
 
