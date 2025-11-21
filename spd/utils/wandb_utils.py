@@ -25,7 +25,8 @@ WORKSPACE_TEMPLATES = {
     "tms_40-10": "https://wandb.ai/goodfire/spd?nw=css034maye",
     "tms_5-2-id": "https://wandb.ai/goodfire/nathu-spd-test-proj?nw=iytdd13y9d0",
     "tms_40-10-id": "https://wandb.ai/goodfire/nathu-spd-test-proj?nw=iytdd13y9d0",
-    "resid_mlp1": "https://wandb.ai/goodfire/nathu-spd?nw=5im20fd95rg",
+    # "resid_mlp1": "https://wandb.ai/goodfire/nathu-spd?nw=5im20fd95rg",
+    "resid_mlp1-2": "https://wandb.ai/goodfire/spd?nw=css034maye",
     "resid_mlp2": "https://wandb.ai/goodfire/nathu-spd?nw=5im20fd95rg",
     "resid_mlp3": "https://wandb.ai/goodfire/nathu-spd?nw=5im20fd95rg",
 }
@@ -211,8 +212,8 @@ def create_workspace_view(run_id: str, experiment_name: str, project: str = "spd
         ws.Tags("tags").isin([experiment_name]),
     ]
 
-    # Save as a new view
-    workspace.save_as_new_view()
+    # # Save as a new view
+    # workspace.save_as_new_view()
 
     return workspace.url
 
